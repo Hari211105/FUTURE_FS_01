@@ -1,0 +1,20 @@
+Alex Carter - Resume Summary
+
+Role: Full Stack Web Developer
+
+Skills:
+- React.js, JavaScript (ES6+), Node.js, Express.js, MongoDB
+- REST API Design, Authentication, Responsive UI Development
+
+Experience Highlights:
+- Built full-stack portfolio and admin dashboard applications
+- Implemented secure CRUD APIs with validation and error handling
+- Designed responsive interfaces optimized for desktop and mobile
+
+Education:
+- Bachelor of Computer Science (Example)
+
+Contact:
+- Email: alex@example.com
+- GitHub: https://github.com/example
+- LinkedIn: https://linkedin.com/in/example
