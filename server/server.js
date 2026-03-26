@@ -39,14 +39,18 @@ app.use((req, res) => {
 
 const startServer = async () => {
   try {
-    await mongoose.connect(process.env.MONGO_URI);
-    app.listen(PORT, () => {
-      console.log(`Portfolio server running on port ${PORT}`);
+    await mongoose.connect(process.env.MONGO_URI, {
+      serverSelectionTimeoutMS: 5000
     });
+    console.log("MongoDB connected.");
   } catch (error) {
-    console.error("Failed to start server:", error.message);
-    process.exit(1);
+    console.warn("MongoDB not available. Contact submissions will be disabled.");
+    console.warn(`MongoDB error: ${error.message}`);
   }
+
+  app.listen(PORT, () => {
+    console.log(`Portfolio server running on port ${PORT}`);
+  });
 };
 
 startServer();

@@ -3,14 +3,15 @@ function AboutSection() {
     <section id="about" className="section about">
       <h2>About Me</h2>
       <p>
-        I am a full-stack developer focused on building production-ready solutions
-        with clean architecture and delightful user experiences. My recent work
-        includes portfolio platforms, dashboard products, and CRM workflows.
+        Entry-level software developer with strong foundations in programming,
+        web development, and problem solving. Built hands-on academic and
+        personal projects using Python, JavaScript, React, Node.js, and computer
+        vision concepts.
       </p>
       <p>
-        I value readable code, meaningful testing, and thoughtful collaboration.
-        I am actively improving my skills in system design and secure API
-        development.
+        Prepared to contribute with accountability, adaptability, and consistent
+        execution on assigned work. Actively learning collaboration workflows,
+        code quality practices, and scalable web development patterns.
       </p>
     </section>
   );

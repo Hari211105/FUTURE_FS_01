@@ -10,7 +10,7 @@ function Header() {
   return (
     <header className="site-header">
       <a href="#home" className="brand-mark" aria-label="Home">
-        AC
+        KH
       </a>
 
       <nav aria-label="Main navigation">

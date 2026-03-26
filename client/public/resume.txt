@@ -1,20 +1,50 @@
-Alex Carter - Resume Summary
+KADAVANTI HARI
+Entry-Level Software Developer | B.Tech CSE 2028
+Andhra Pradesh, India
 
-Role: Full Stack Web Developer
+PROFESSIONAL SUMMARY
+Entry-level software developer with strong foundations in programming, web development,
+and problem solving. Built hands-on academic and personal projects using Python,
+JavaScript, React, Node.js, and computer vision concepts.
 
-Skills:
-- React.js, JavaScript (ES6+), Node.js, Express.js, MongoDB
-- REST API Design, Authentication, Responsive UI Development
+EDUCATION
+B.Tech in Computer Science Engineering
+Miracle Educational Society Group of Institutions
+Duration: 2024 - 2028 (Expected)
+CGPA: 8.3
 
-Experience Highlights:
-- Built full-stack portfolio and admin dashboard applications
-- Implemented secure CRUD APIs with validation and error handling
-- Designed responsive interfaces optimized for desktop and mobile
+PROJECTS
+1) Gesture Recognition System
+	Stack: Python, OpenCV, Machine Learning, Computer Vision
+	Developed a touch-free control system that recognizes hand gestures and maps
+	them to actions, demonstrating practical application of computer vision and
+	real-time interaction design.
 
-Education:
-- Bachelor of Computer Science (Example)
+2) Modern Portfolio Website
+	Stack: React, Vite, CSS, JavaScript
+	Designed and developed a recruiter-focused portfolio website with responsive
+	UI, resume delivery, and direct contact workflow.
 
-Contact:
-- Email: alex@example.com
-- GitHub: https://github.com/example
-- LinkedIn: https://linkedin.com/in/example
+3) Contact Service API
+	Stack: Node.js, Express.js, REST API, CORS
+	Built a backend contact submission API with request validation, configurable
+	integrations, and development-friendly CORS handling.
+
+CORE SKILLS
+Python, JavaScript, Java, C++, HTML, CSS, React, Node.js, Express.js, Git
+
+ACHIEVEMENTS
+- Maintaining a CGPA of 8.3 in B.Tech Computer Science Engineering
+- Built multiple hands-on projects across computer vision, frontend, and backend
+
+STRENGTHS
+- Fast learner
+- Problem solving
+- Team collaboration
+- Clean coding habits
+
+CONTACT
+Phone: 8885778941
+Email: kadavanti.hari2989@gmail.com
+LinkedIn: hari-kadavanti-93011834b
+GitHub: Hari211105
